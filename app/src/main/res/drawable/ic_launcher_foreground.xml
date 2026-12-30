@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <!-- Document with folded corner, fleet green on navy.
+         Glyph kept inside the adaptive-icon safe zone. -->
+    <path android:fillColor="#7fd069"
+        android:pathData="M34,20 L62,20 L76,34 L76,88 L34,88 Z" />
+    <path android:fillColor="#2e5c24"
+        android:pathData="M62,20 L62,34 L76,34 Z" />
+    <path android:fillColor="#16222f"
+        android:pathData="M42,48 L68,48 L68,53 L42,53 Z" />
+    <path android:fillColor="#16222f"
+        android:pathData="M42,59 L68,59 L68,64 L42,64 Z" />
+    <path android:fillColor="#16222f"
+        android:pathData="M42,70 L58,70 L58,75 L42,75 Z" />
+</vector>
